@@ -1,0 +1,28 @@
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.exe
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.deps.json
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.runtimeconfig.json
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.dll
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.pdb
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.AssemblyInfo.cs
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.dll
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\refint\StudentResultsSystem.dll
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.pdb
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.genruntimeconfig.cache
+C:\Users\USER\Desktop\C# proj\StudentResultsSystem\obj\Debug\net10.0\ref\StudentResultsSystem.dll
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.exe
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.deps.json
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.runtimeconfig.json
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.dll
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\bin\Debug\net10.0\StudentResultsSystem.pdb
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.AssemblyInfo.cs
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.dll
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\refint\StudentResultsSystem.dll
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.pdb
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\StudentResultsSystem.genruntimeconfig.cache
+C:\Users\USER\Desktop\Chrislyn\StudentResultsSystem\obj\Debug\net10.0\ref\StudentResultsSystem.dll
